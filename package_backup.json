@@ -1,0 +1,38 @@
+{
+  "name": "genibi-mental-fitness-app",
+  "version": "1.0.0",
+  "description": "Mental fitness app for Nigerian students",
+  "main": "index.js",
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "test": "jest",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "type-check": "tsc --noEmit",
+    "web": "webpack serve --config webpack.config.js",
+    "build:web": "webpack --config webpack.config.js --mode production"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-native": "0.75.2",
+    "react-native-web": "^0.19.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "webpack": "^5.0.0",
+    "webpack-cli": "^5.0.0",
+    "webpack-dev-server": "^4.0.0",
+    "html-webpack-plugin": "^5.0.0",
+    "babel-loader": "^9.0.0",
+    "@babel/core": "^7.0.0",
+    "@babel/preset-env": "^7.0.0",
+    "@babel/preset-react": "^7.0.0",
+    "@babel/preset-typescript": "^7.0.0",
+    "@babel/plugin-proposal-class-properties": "^7.0.0",
+    "@babel/plugin-transform-runtime": "^7.0.0",
+    "style-loader": "^3.0.0",
+    "css-loader": "^6.0.0",
+    "file-loader": "^6.0.0"
+  }
+}
